@@ -1,0 +1,13 @@
+div{
+    background-color: lightblue;
+    padding: 10px;
+    font-size: 30px;
+    text-align: center;
+    border: 2px solid cyan;
+    color: darkblue;
+}
+p{
+    text-align: center;
+    font-size: 20px;
+    color: darkblue;
+}
